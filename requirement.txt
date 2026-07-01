@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+mcp
+openai
+python-dotenv
+httpx
+pydantic
+pydantic-settings
+loguru
+
+pytest
+pytest-asyncio
+black
+ruff
+mypy
